@@ -28,7 +28,7 @@ Platewell is an iPhone app by Yukun Sun for logging meals, water, supplements an
 
 - Support / 支持: https://yksun.github.io/Platewell/
 - Privacy Policy / 隐私政策: https://yksun.github.io/Platewell/privacy.html
-- Contact / 联系: sunyukun9@gmail.com
+- Contact / 联系: platewell@ysun.dev
 
 Platewell is for general wellness and food logging. It is not a medical device and does not provide medical advice.
 
